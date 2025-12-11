@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 style="text-align: center; margin-bottom: 2rem; color: var(--secondary);">Guía de Reciclaje</h1>
+
+<div class="card-grid">
+    <div class="card" style="border-left: 5px solid #3b82f6;">
+        <div class="card-content">
+            <h2 style="color: #3b82f6;">Papel y Cartón (Contenedor Azul)</h2>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem; color: var(--text-muted);">
+                <li>Cajas de cartón (desmontadas)</li>
+                <li>Periódicos y revistas</li>
+                <li>Folletos publicitarios</li>
+                <li>Bolsas de papel</li>
+            </ul>
+            <p style="margin-top: 1rem; font-size: 0.9rem;"><strong>NO:</strong> Papel manchado de grasa (cajas de
+                pizza), servilletas sucias.</p>
+        </div>
+    </div>
+
+    <div class="card" style="border-left: 5px solid #f59e0b;">
+        <div class="card-content">
+            <h2 style="color: #f59e0b;">Envases y Plásticos (Contenedor Amarillo)</h2>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem; color: var(--text-muted);">
+                <li>Botellas de plástico</li>
+                <li>Latas de bebida y conserva</li>
+                <li>Briks (leche, zumo)</li>
+                <li>Tapas y tapones de plástico</li>
+            </ul>
+            <p style="margin-top: 1rem; font-size: 0.9rem;"><strong>NO:</strong> Juguetes de plástico, cubos, cepillos
+                de dientes.</p>
+        </div>
+    </div>
+
+    <div class="card" style="border-left: 5px solid #10b981;">
+        <div class="card-content">
+            <h2 style="color: #10b981;">Vidrio (Contenedor Verde)</h2>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem; color: var(--text-muted);">
+                <li>Botellas de vidrio</li>
+                <li>Tarros de alimentos</li>
+                <li>Frascos de colonia</li>
+            </ul>
+            <p style="margin-top: 1rem; font-size: 0.9rem;"><strong>NO:</strong> Vasos rotos, espejos, bombillas,
+                porcelana.</p>
+        </div>
+    </div>
+
+    <div class="card" style="border-left: 5px solid #ef4444;">
+        <div class="card-content">
+            <h2 style="color: #ef4444;">Pilas y Electrónicos</h2>
+            <p style="margin-top: 1rem; color: var(--text-muted);">
+                Estos residuos son altamente contaminantes y <strong>NUNCA</strong> deben ir a la basura común. Llévalos
+                a puntos limpios o contenedores específicos en supermercados.
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
